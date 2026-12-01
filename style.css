@@ -186,6 +186,17 @@ main { display: block; }
 .thumb-photo .thumb-play { background: rgba(20, 20, 20, 0.35); }
 .thumb-vertical { aspect-ratio: 9 / 16; }
 
+/* ---------- 시리즈 그룹 (AI 영상) ---------- */
+.series-group { margin-top: 56px; }
+.cat-head + .series-group { margin-top: 0; }
+.series-title {
+  font-size: 20px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  margin-bottom: 18px;
+}
+.series-group .shorts-shelf { margin-top: 0; }
+
 /* ---------- 숏폼(세로 영상) 선반 ---------- */
 .shorts-shelf { margin-top: 64px; }
 .shorts-label {
