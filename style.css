@@ -109,6 +109,46 @@ main { display: block; }
 }
 .works, .about, .contact { padding: 96px 6vw; max-width: 1280px; }
 
+/* ---------- 카테고리 바로가기 ---------- */
+.cat-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0 6vw;
+  max-width: 1280px;
+  margin-bottom: 72px;
+}
+.cat-nav a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+  text-decoration: none;
+  padding: 9px 18px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  transition: color 0.2s, border-color 0.2s;
+}
+.cat-nav a:hover { color: var(--ink); border-color: var(--ink); }
+
+/* ---------- 카테고리 섹션 ---------- */
+.cat-section { border-top: 1px solid var(--line); }
+.cat-head { margin-bottom: 40px; }
+.cat-kicker {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--accent);
+  margin-bottom: 10px;
+}
+.cat-title {
+  font-size: clamp(26px, 3.4vw, 40px);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+.cat-desc { font-size: 15px; color: var(--muted); }
+
 /* ---------- Works 그리드 ---------- */
 .works-grid {
   display: grid;
@@ -142,6 +182,27 @@ main { display: block; }
 .thumb-dark  { background: linear-gradient(135deg, #17181c 0%, #23262e 55%, #2e3350 100%); }
 .thumb-warm  { background: linear-gradient(135deg, #2a1f1a 0%, #43302a 55%, #6b4a38 100%); }
 .thumb-soon  { background: #efede8; border: 1px dashed #cfccc2; }
+.thumb-photo { background-size: cover; background-position: center; }
+.thumb-photo .thumb-play { background: rgba(20, 20, 20, 0.35); }
+.thumb-vertical { aspect-ratio: 9 / 16; }
+
+/* ---------- 숏폼(세로 영상) 선반 ---------- */
+.shorts-shelf { margin-top: 64px; }
+.shorts-label {
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  color: var(--muted);
+  margin-bottom: 24px;
+}
+.shorts-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+.shorts-card .work-meta h3 { font-size: 15px; }
+.shorts-card .thumb-vertical { padding: 20px; }
+.shorts-card .thumb-vertical .thumb-ep { font-size: 12px; }
 
 .thumb-ep {
   font-size: 13px;
@@ -233,6 +294,7 @@ main { display: block; }
 /* ---------- 모바일 ---------- */
 @media (max-width: 720px) {
   .works-grid { grid-template-columns: 1fr; }
+  .shorts-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
   .br-mobile { display: inline; }
   .nav { padding: 16px 5vw; }
   .nav-links { gap: 18px; }
