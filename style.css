@@ -196,9 +196,20 @@ main { display: block; }
   margin-bottom: 24px;
 }
 .shorts-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 12px;
+  scrollbar-width: thin;
+  scrollbar-color: #d6d3cb transparent;
+}
+.shorts-grid::-webkit-scrollbar { height: 6px; }
+.shorts-grid::-webkit-scrollbar-thumb { background: #d6d3cb; border-radius: 999px; }
+.shorts-grid::-webkit-scrollbar-track { background: transparent; }
+.shorts-grid .shorts-card {
+  flex: 0 0 220px;
+  scroll-snap-align: start;
 }
 .shorts-card .work-meta h3 { font-size: 15px; }
 .shorts-card .thumb-vertical { padding: 20px; }
@@ -294,7 +305,8 @@ main { display: block; }
 /* ---------- 모바일 ---------- */
 @media (max-width: 720px) {
   .works-grid { grid-template-columns: 1fr; }
-  .shorts-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+  .shorts-grid { gap: 14px; }
+  .shorts-grid .shorts-card { flex-basis: 150px; }
   .br-mobile { display: inline; }
   .nav { padding: 16px 5vw; }
   .nav-links { gap: 18px; }
