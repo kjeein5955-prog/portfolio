@@ -155,6 +155,7 @@ main { display: block; }
   grid-template-columns: repeat(2, 1fr);
   gap: 48px 32px;
 }
+
 .work-card { display: flex; flex-direction: column; }
 
 .work-thumb {
@@ -196,6 +197,7 @@ main { display: block; }
   margin-bottom: 18px;
 }
 .series-group .shorts-shelf { margin-top: 0; }
+.series-group .shorts-shelf + .shorts-shelf { margin-top: 40px; }
 
 /* ---------- 숏폼(세로 영상) 선반 ---------- */
 .shorts-shelf { margin-top: 64px; }
@@ -222,6 +224,8 @@ main { display: block; }
   flex: 0 0 220px;
   scroll-snap-align: start;
 }
+/* 가로(16:9) 영상 선반 */
+.shorts-grid.h-grid .shorts-card { flex-basis: 320px; }
 .shorts-card .work-meta h3 { font-size: 15px; }
 .shorts-card .thumb-vertical { padding: 20px; }
 .shorts-card .thumb-vertical .thumb-ep { font-size: 12px; }
@@ -316,6 +320,7 @@ main { display: block; }
 /* ---------- 모바일 ---------- */
 @media (max-width: 720px) {
   .works-grid { grid-template-columns: 1fr; }
+  .shorts-grid.h-grid .shorts-card { flex-basis: 240px; }
   .shorts-grid { gap: 14px; }
   .shorts-grid .shorts-card { flex-basis: 150px; }
   .br-mobile { display: inline; }
