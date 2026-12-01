@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Jeein Kim — Video Editor</title>
-  <meta name="description" content="김지인, 영상 편집자 포트폴리오. 인터뷰 다큐멘터리, 브랜드 필름, 광고 영상을 만듭니다.">
+  <meta name="description" content="김지인, 영상 편집자 포트폴리오. 인터뷰 다큐멘터리, 행사 영상, AI 숏폼, 브랜드 필름을 만듭니다.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -30,64 +30,232 @@
         편집을 만듭니다.
       </h1>
       <p class="hero-sub">
-        인터뷰 다큐멘터리부터 브랜드 필름까지,<br class="br-mobile">
+        인터뷰 다큐멘터리부터 행사 영상, AI 숏폼까지,<br class="br-mobile">
         사람과 이야기에 집중하는 영상을 편집합니다.
       </p>
       <a class="hero-cta" href="#works">작업 보기 ↓</a>
     </section>
 
-    <!-- ============ 작업 목록 ============ -->
-    <section id="works" class="works">
-      <h2 class="section-title">Works</h2>
+    <!-- ============ 카테고리 바로가기 ============ -->
+    <nav id="works" class="cat-nav" aria-label="작업 카테고리">
+      <a href="#longform">롱폼 편집</a>
+      <a href="#event">행사 영상</a>
+      <a href="#ai">AI 영상</a>
+      <a href="#client">업체영상 편집</a>
+    </nav>
+
+    <!-- ============ 롱폼 편집 ============ -->
+    <section id="longform" class="works cat-section">
+      <div class="cat-head">
+        <p class="cat-kicker">LONG-FORM</p>
+        <h2 class="cat-title">롱폼 편집</h2>
+        <p class="cat-desc">다큐멘터리 · 인터뷰 시리즈</p>
+      </div>
 
       <div class="works-grid">
 
-        <!-- 작업 카드 1: 엑스로드 EP.1
-             ※ 영상 링크가 생기면 아래 thumb 안의 iframe 주석을 풀고 src를 바꾸면 됩니다. -->
-        <article class="work-card">
-          <a class="work-thumb thumb-dark" href="#" aria-label="XROAD EP.1 GAME CHANGE">
-            <!-- ▼ YouTube 임베드 예시 (링크 확정 후 교체)
-            <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="XROAD EP.1" frameborder="0" allowfullscreen></iframe>
-            -->
-            <span class="thumb-ep">EP.1</span>
-            <span class="thumb-name">GAME CHANGE</span>
-            <span class="thumb-play">▶</span>
-          </a>
-          <div class="work-meta">
-            <h3>XROAD EP.1 「GAME CHANGE」</h3>
-            <p>두 게임 회사 대표의 인터뷰 다큐멘터리 · 2026</p>
-          </div>
-        </article>
-
-        <!-- 작업 카드 2: 엑스로드 EP.2 -->
-        <article class="work-card">
-          <a class="work-thumb thumb-warm" href="#" aria-label="XROAD EP.2 BY YOUR SIDE">
-            <!-- ▼ YouTube 임베드 예시 (링크 확정 후 교체)
-            <iframe src="https://www.youtube.com/embed/VIDEO_ID" title="XROAD EP.2" frameborder="0" allowfullscreen></iframe>
-            -->
-            <span class="thumb-ep">EP.2</span>
-            <span class="thumb-name">BY YOUR SIDE</span>
-            <span class="thumb-play">▶</span>
-          </a>
-          <div class="work-meta">
-            <h3>XROAD EP.2 「BY YOUR SIDE」</h3>
-            <p>환자 곁에 선 두 창업자의 병원 다큐멘터리 · 2026</p>
-          </div>
-        </article>
-
-        <!-- 작업 카드 3: 추가 예정 슬롯
-             ※ 새 작업을 추가할 때는 이 블록 전체를 복사해서 쓰면 됩니다. -->
+        <!-- 빈 슬롯: 새 작업 추가 시 이 블록 전체를 복사해서 사용 -->
         <article class="work-card">
           <a class="work-thumb thumb-soon" href="#" aria-label="작업 추가 예정">
-            <span class="thumb-ep">NEXT</span>
+            <span class="thumb-ep">SOON</span>
             <span class="thumb-name">새 작업 준비 중</span>
           </a>
           <div class="work-meta">
-            <h3>Brand Film</h3>
+            <h3>Documentary</h3>
             <p>곧 공개됩니다</p>
           </div>
         </article>
 
+        <article class="work-card">
+          <a class="work-thumb thumb-soon" href="#" aria-label="작업 추가 예정">
+            <span class="thumb-ep">SOON</span>
+            <span class="thumb-name">새 작업 준비 중</span>
+          </a>
+          <div class="work-meta">
+            <h3>Documentary</h3>
+            <p>곧 공개됩니다</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ 행사 영상 ============ -->
+    <section id="event" class="works cat-section">
+      <div class="cat-head">
+        <p class="cat-kicker">EVENT</p>
+        <h2 class="cat-title">행사 영상</h2>
+        <p class="cat-desc">행사 스케치 · 하이라이트 · 현장 기록</p>
+      </div>
+
+      <div class="works-grid">
+
+        <!-- 빈 슬롯: 새 작업 추가 시 이 블록 전체를 복사해서 사용 -->
+        <article class="work-card">
+          <a class="work-thumb thumb-soon" href="#" aria-label="작업 추가 예정">
+            <span class="thumb-ep">SOON</span>
+            <span class="thumb-name">새 작업 준비 중</span>
+          </a>
+          <div class="work-meta">
+            <h3>Event Film</h3>
+            <p>곧 공개됩니다</p>
+          </div>
+        </article>
+
+        <article class="work-card">
+          <a class="work-thumb thumb-soon" href="#" aria-label="작업 추가 예정">
+            <span class="thumb-ep">SOON</span>
+            <span class="thumb-name">새 작업 준비 중</span>
+          </a>
+          <div class="work-meta">
+            <h3>Event Film</h3>
+            <p>곧 공개됩니다</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============ AI 영상 ============ -->
+    <section id="ai" class="works cat-section">
+      <div class="cat-head">
+        <p class="cat-kicker">AI · SHORT-FORM</p>
+        <h2 class="cat-title">AI 영상</h2>
+        <p class="cat-desc">AI 제작 숏폼 · 생성형 영상 실험</p>
+      </div>
+
+      <div class="works-grid">
+
+        <!-- 작업 카드: 강동성심병원 감동스토리 EP.4 (AI 숏폼) -->
+        <article class="work-card">
+          <div class="work-thumb">
+            <iframe src="https://www.youtube.com/embed/DpOyz_6JqW0" title="강동성심병원 감동스토리 EP.4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="work-meta">
+            <h3>강동성심병원 감동스토리 EP.4</h3>
+            <p>AI 제작 병원 스토리 숏폼 · 2026</p>
+          </div>
+        </article>
+
+        <!-- 작업 카드: 두 번째 AI 영상 (강동성심병원 감동스토리) -->
+        <article class="work-card">
+          <div class="work-thumb">
+            <iframe src="https://www.youtube.com/embed/0qx_xCUARVs" title="강동성심병원 감동스토리" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <div class="work-meta">
+            <h3>강동성심병원 감동스토리</h3>
+            <p>AI 제작 병원 스토리 숏폼 · 2026</p>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- ========= 숏폼(세로 영상) 선반 =========
+           세로 숏폼 추가 시 아래 shorts-card 블록을 복사하고,
+           플레이스홀더 대신 <iframe src="https://www.youtube.com/embed/VIDEO_ID" ...>를 넣으면 됩니다. -->
+      <div class="shorts-shelf">
+        <p class="shorts-label">SHORTS · 세로 영상</p>
+        <div class="shorts-grid">
+
+          <article class="shorts-card">
+            <div class="work-thumb thumb-soon thumb-vertical">
+              <span class="thumb-ep">SOON</span>
+            </div>
+            <div class="work-meta">
+              <h3>Shorts</h3>
+              <p>곧 공개됩니다</p>
+            </div>
+          </article>
+
+          <article class="shorts-card">
+            <div class="work-thumb thumb-soon thumb-vertical">
+              <span class="thumb-ep">SOON</span>
+            </div>
+            <div class="work-meta">
+              <h3>Shorts</h3>
+              <p>곧 공개됩니다</p>
+            </div>
+          </article>
+
+          <article class="shorts-card">
+            <div class="work-thumb thumb-soon thumb-vertical">
+              <span class="thumb-ep">SOON</span>
+            </div>
+            <div class="work-meta">
+              <h3>Shorts</h3>
+              <p>곧 공개됩니다</p>
+            </div>
+          </article>
+
+          <article class="shorts-card">
+            <div class="work-thumb thumb-soon thumb-vertical">
+              <span class="thumb-ep">SOON</span>
+            </div>
+            <div class="work-meta">
+              <h3>Shorts</h3>
+              <p>곧 공개됩니다</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 업체영상 편집 ============ -->
+    <section id="client" class="works cat-section">
+      <div class="cat-head">
+        <p class="cat-kicker">CLIENT WORK</p>
+        <h2 class="cat-title">업체영상 편집</h2>
+        <p class="cat-desc">기업 · 업체 의뢰 영상 편집</p>
+      </div>
+
+      <!-- ========= 업체 숏폼(세로 영상) 선반 ========= -->
+      <div class="shorts-shelf">
+        <p class="shorts-label">SHORTS · 세로 영상</p>
+        <div class="shorts-grid">
+
+          <!-- 숏폼 카드: 부천요양원 -->
+          <article class="shorts-card">
+            <div class="work-thumb thumb-vertical">
+              <iframe src="https://www.youtube.com/embed/kNlQA2H7Om8" title="부천요양원 홍보 숏폼" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+            <div class="work-meta">
+              <h3>부천요양원</h3>
+              <p>업체 의뢰 30초 숏폼 · 2026</p>
+            </div>
+          </article>
+
+          <article class="shorts-card">
+            <div class="work-thumb thumb-soon thumb-vertical">
+              <span class="thumb-ep">SOON</span>
+            </div>
+            <div class="work-meta">
+              <h3>Shorts</h3>
+              <p>곧 공개됩니다</p>
+            </div>
+          </article>
+
+          <article class="shorts-card">
+            <div class="work-thumb thumb-soon thumb-vertical">
+              <span class="thumb-ep">SOON</span>
+            </div>
+            <div class="work-meta">
+              <h3>Shorts</h3>
+              <p>곧 공개됩니다</p>
+            </div>
+          </article>
+
+          <article class="shorts-card">
+            <div class="work-thumb thumb-soon thumb-vertical">
+              <span class="thumb-ep">SOON</span>
+            </div>
+            <div class="work-meta">
+              <h3>Shorts</h3>
+              <p>곧 공개됩니다</p>
+            </div>
+          </article>
+
+        </div>
       </div>
     </section>
 
@@ -96,13 +264,15 @@
       <h2 class="section-title">About</h2>
       <p class="about-text">
         프리랜스 영상 편집자 김지인입니다.<br>
-        인터뷰 시리즈 「XROAD」의 오프닝·브릿지·타이틀을 포함한 편집을 맡고 있고,<br>
-        광고 영상과 브랜드 콘텐츠를 기획부터 편집까지 함께합니다.<br>
+        인터뷰 다큐멘터리 시리즈의 오프닝·브릿지·타이틀을 포함한 편집을 맡고 있고,<br>
+        행사 영상과 AI 숏폼, 브랜드 콘텐츠를 기획부터 편집까지 함께합니다.<br>
         좋은 편집은 보이지 않는 곳에서 이야기를 움직인다고 믿습니다.
       </p>
       <ul class="about-list">
         <li>다큐멘터리 · 인터뷰 편집</li>
-        <li>광고 · 브랜드 필름</li>
+        <li>행사 영상</li>
+        <li>AI 숏폼 제작</li>
+        <li>업체영상 편집</li>
         <li>모션 그래픽 타이틀</li>
       </ul>
     </section>
