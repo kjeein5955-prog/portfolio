@@ -7,6 +7,13 @@
   <meta name="description" content="김지인, 영상 편집자 포트폴리오. 인터뷰 다큐멘터리, 행사 영상, AI 숏폼, 브랜드 필름을 만듭니다.">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
   <link rel="stylesheet" href="style.css">
+<style>
+.yt-facade{position:absolute;inset:0;width:100%;height:100%;border:0;padding:0;cursor:pointer;background-color:#000;background-size:cover;background-position:center}
+.yt-play{position:absolute;left:50%;top:50%;width:64px;height:44px;margin:-22px 0 0 -32px;background:rgba(0,0,0,.75);border-radius:12px}
+.yt-play:after{content:"";position:absolute;left:26px;top:13px;border-style:solid;border-width:9px 0 9px 16px;border-color:transparent transparent transparent #fff}
+.yt-facade:hover .yt-play{background:#f00}
+.work-thumb .yt-iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+</style>
 </head>
 <body>
 
@@ -73,7 +80,7 @@
         <!-- 작업 카드: COSMIC ODYSSEY & DEMODAY (행사 영상) -->
         <article class="work-card">
           <div class="work-thumb">
-            <iframe src="https://www.youtube.com/embed/wazNgKEr_h8" title="COSMIC ODYSSEY & DEMODAY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <button class="yt-facade" type="button" data-id="wazNgKEr_h8" aria-label="재생: COSMIC ODYSSEY & DEMODAY" style="background-image:url(https://i.ytimg.com/vi/wazNgKEr_h8/hqdefault.jpg)"><span class="yt-play"></span></button>
           </div>
           <div class="work-meta">
             <h3>COSMIC ODYSSEY &amp; DEMODAY</h3>
@@ -84,7 +91,7 @@
         <!-- 작업 카드: 장보고글로벌재단 창립 10주년 발자취 (행사 영상) -->
         <article class="work-card">
           <div class="work-thumb">
-            <iframe src="https://www.youtube.com/embed/EXrAFe3ksqo" title="장보고글로벌재단 창립 10주년 발자취" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <button class="yt-facade" type="button" data-id="EXrAFe3ksqo" aria-label="재생: 장보고글로벌재단 창립 10주년 발자취" style="background-image:url(https://i.ytimg.com/vi/EXrAFe3ksqo/hqdefault.jpg)"><span class="yt-play"></span></button>
           </div>
           <div class="work-meta">
             <h3>장보고글로벌재단 창립 10주년 발자취</h3>
@@ -110,7 +117,7 @@
 
         <article class="work-card">
           <div class="work-thumb">
-            <iframe src="https://www.youtube.com/embed/DpOyz_6JqW0" title="감동스토리 EP.4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <button class="yt-facade" type="button" data-id="DpOyz_6JqW0" aria-label="재생: 감동스토리 EP.4" style="background-image:url(https://i.ytimg.com/vi/DpOyz_6JqW0/hqdefault.jpg)"><span class="yt-play"></span></button>
           </div>
           <div class="work-meta">
             <h3>감동스토리 EP.4</h3>
@@ -120,7 +127,7 @@
 
         <article class="work-card">
           <div class="work-thumb">
-            <iframe src="https://www.youtube.com/embed/0qx_xCUARVs" title="감동스토리" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            <button class="yt-facade" type="button" data-id="0qx_xCUARVs" aria-label="재생: 감동스토리" style="background-image:url(https://i.ytimg.com/vi/0qx_xCUARVs/hqdefault.jpg)"><span class="yt-play"></span></button>
           </div>
           <div class="work-meta">
             <h3>감동스토리</h3>
@@ -139,7 +146,7 @@
 
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/G_jHeJpd3fk" title="유나 & 미우 EP.7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="G_jHeJpd3fk" aria-label="재생: 유나 & 미우 EP.7" style="background-image:url(https://i.ytimg.com/vi/G_jHeJpd3fk/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>유나 & 미우 EP.7</h3>
@@ -149,7 +156,7 @@
 
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/7-w0Hz36A0k" title="유나 & 미우 EP.6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="7-w0Hz36A0k" aria-label="재생: 유나 & 미우 EP.6" style="background-image:url(https://i.ytimg.com/vi/7-w0Hz36A0k/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>유나 & 미우 EP.6</h3>
@@ -159,7 +166,7 @@
 
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/qXGCAXZnfY4" title="유나 & 미우 EP.5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="qXGCAXZnfY4" aria-label="재생: 유나 & 미우 EP.5" style="background-image:url(https://i.ytimg.com/vi/qXGCAXZnfY4/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>유나 & 미우 EP.5</h3>
@@ -169,7 +176,7 @@
 
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/7GEwsbFkFQo" title="유나 & 미우 EP.3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="7GEwsbFkFQo" aria-label="재생: 유나 & 미우 EP.3" style="background-image:url(https://i.ytimg.com/vi/7GEwsbFkFQo/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>유나 & 미우 EP.3</h3>
@@ -179,7 +186,7 @@
 
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/hnsRVumJ63o" title="유나 & 미우 EP.2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="hnsRVumJ63o" aria-label="재생: 유나 & 미우 EP.2" style="background-image:url(https://i.ytimg.com/vi/hnsRVumJ63o/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>유나 & 미우 EP.2</h3>
@@ -189,7 +196,7 @@
 
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/X8XdG4LqTOo" title="유나 & 미우 EP.1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="X8XdG4LqTOo" aria-label="재생: 유나 & 미우 EP.1" style="background-image:url(https://i.ytimg.com/vi/X8XdG4LqTOo/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>유나 & 미우 EP.1</h3>
@@ -235,7 +242,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.9 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/C_5HVibiIYc" title="닥터라비오 기미 EP.9" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="C_5HVibiIYc" aria-label="재생: 닥터라비오 기미 EP.9" style="background-image:url(https://i.ytimg.com/vi/C_5HVibiIYc/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.9</h3>
@@ -246,7 +253,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.8 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/l-mw-GM-vvc" title="닥터라비오 기미 EP.8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="l-mw-GM-vvc" aria-label="재생: 닥터라비오 기미 EP.8" style="background-image:url(https://i.ytimg.com/vi/l-mw-GM-vvc/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.8</h3>
@@ -257,7 +264,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.7-1 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/zb0IVBl28Wg" title="닥터라비오 기미 EP.7-1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="zb0IVBl28Wg" aria-label="재생: 닥터라비오 기미 EP.7-1" style="background-image:url(https://i.ytimg.com/vi/zb0IVBl28Wg/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.7-1</h3>
@@ -268,7 +275,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.7 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/XvdJC9w4FqM" title="닥터라비오 기미 EP.7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="XvdJC9w4FqM" aria-label="재생: 닥터라비오 기미 EP.7" style="background-image:url(https://i.ytimg.com/vi/XvdJC9w4FqM/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.7</h3>
@@ -279,7 +286,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.6 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/pd1wbYkK0-o" title="닥터라비오 기미 EP.6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="pd1wbYkK0-o" aria-label="재생: 닥터라비오 기미 EP.6" style="background-image:url(https://i.ytimg.com/vi/pd1wbYkK0-o/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.6</h3>
@@ -290,7 +297,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.5 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/BsJ4mvhFOOE" title="닥터라비오 기미 EP.5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="BsJ4mvhFOOE" aria-label="재생: 닥터라비오 기미 EP.5" style="background-image:url(https://i.ytimg.com/vi/BsJ4mvhFOOE/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.5</h3>
@@ -301,7 +308,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.4 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/u8GvQ3TnEe4" title="닥터라비오 기미 EP.4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="u8GvQ3TnEe4" aria-label="재생: 닥터라비오 기미 EP.4" style="background-image:url(https://i.ytimg.com/vi/u8GvQ3TnEe4/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.4</h3>
@@ -312,7 +319,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.3 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/9_LfbiMmbIw" title="닥터라비오 기미 EP.3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="9_LfbiMmbIw" aria-label="재생: 닥터라비오 기미 EP.3" style="background-image:url(https://i.ytimg.com/vi/9_LfbiMmbIw/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.3</h3>
@@ -323,7 +330,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.2-1 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/Ib0_s0xjPXo" title="닥터라비오 기미 EP.2-1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="Ib0_s0xjPXo" aria-label="재생: 닥터라비오 기미 EP.2-1" style="background-image:url(https://i.ytimg.com/vi/Ib0_s0xjPXo/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.2-1</h3>
@@ -334,7 +341,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.2 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/R12AWMDXcMc" title="닥터라비오 기미 EP.2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="R12AWMDXcMc" aria-label="재생: 닥터라비오 기미 EP.2" style="background-image:url(https://i.ytimg.com/vi/R12AWMDXcMc/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.2</h3>
@@ -345,7 +352,7 @@
             <!-- 숏폼 카드: 닥터라비오 기미 EP.1 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/JHXLUtJxlNA" title="닥터라비오 기미 EP.1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="JHXLUtJxlNA" aria-label="재생: 닥터라비오 기미 EP.1" style="background-image:url(https://i.ytimg.com/vi/JHXLUtJxlNA/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>기미 EP.1</h3>
@@ -365,7 +372,7 @@
             <!-- 숏폼 카드: 바데콜린 헤베시아ep7 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/UDwGnVVASpg" title="바데콜린 헤베시아ep7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="UDwGnVVASpg" aria-label="재생: 바데콜린 헤베시아ep7" style="background-image:url(https://i.ytimg.com/vi/UDwGnVVASpg/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>헤베시아ep7</h3>
@@ -376,7 +383,7 @@
             <!-- 숏폼 카드: 바데콜린 헤베시아ep6 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/-oI0gXDIqx4" title="바데콜린 헤베시아ep6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="-oI0gXDIqx4" aria-label="재생: 바데콜린 헤베시아ep6" style="background-image:url(https://i.ytimg.com/vi/-oI0gXDIqx4/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>헤베시아ep6</h3>
@@ -387,7 +394,7 @@
             <!-- 숏폼 카드: 바데콜린 헤베시아ep5 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/aqjvDysMIGU" title="바데콜린 헤베시아ep5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="aqjvDysMIGU" aria-label="재생: 바데콜린 헤베시아ep5" style="background-image:url(https://i.ytimg.com/vi/aqjvDysMIGU/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>헤베시아ep5</h3>
@@ -398,7 +405,7 @@
             <!-- 숏폼 카드: 바데콜린 헤베시아ep4 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/z9sp8-RHtFM" title="바데콜린 헤베시아ep4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="z9sp8-RHtFM" aria-label="재생: 바데콜린 헤베시아ep4" style="background-image:url(https://i.ytimg.com/vi/z9sp8-RHtFM/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>헤베시아ep4</h3>
@@ -409,7 +416,7 @@
             <!-- 숏폼 카드: 바데콜린 헤베시아ep3 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/PzTEdwsgm7c" title="바데콜린 헤베시아ep3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="PzTEdwsgm7c" aria-label="재생: 바데콜린 헤베시아ep3" style="background-image:url(https://i.ytimg.com/vi/PzTEdwsgm7c/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>헤베시아ep3</h3>
@@ -420,7 +427,7 @@
             <!-- 숏폼 카드: 바데콜린 헤베시아ep2 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/FVRp9zCFNQI" title="바데콜린 헤베시아ep2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="FVRp9zCFNQI" aria-label="재생: 바데콜린 헤베시아ep2" style="background-image:url(https://i.ytimg.com/vi/FVRp9zCFNQI/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>헤베시아ep2</h3>
@@ -431,7 +438,7 @@
             <!-- 숏폼 카드: 바데콜린 헤베시아ep1 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/4Z5QTLL4C0M" title="바데콜린 헤베시아ep1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="4Z5QTLL4C0M" aria-label="재생: 바데콜린 헤베시아ep1" style="background-image:url(https://i.ytimg.com/vi/4Z5QTLL4C0M/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>헤베시아ep1</h3>
@@ -441,7 +448,7 @@
             <!-- 숏폼 카드: 바데콜린 ep13 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/KknT-FDWD_Q" title="바데콜린 ep13" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="KknT-FDWD_Q" aria-label="재생: 바데콜린 ep13" style="background-image:url(https://i.ytimg.com/vi/KknT-FDWD_Q/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep13</h3>
@@ -452,7 +459,7 @@
             <!-- 숏폼 카드: 바데콜린 ep12 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/xGbx1nTeu9w" title="바데콜린 ep12" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="xGbx1nTeu9w" aria-label="재생: 바데콜린 ep12" style="background-image:url(https://i.ytimg.com/vi/xGbx1nTeu9w/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep12</h3>
@@ -463,7 +470,7 @@
             <!-- 숏폼 카드: 바데콜린 ep11 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/zY-Luj37KCk" title="바데콜린 ep11" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="zY-Luj37KCk" aria-label="재생: 바데콜린 ep11" style="background-image:url(https://i.ytimg.com/vi/zY-Luj37KCk/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep11</h3>
@@ -474,7 +481,7 @@
             <!-- 숏폼 카드: 바데콜린 ep10-2 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/TEGnjTT1fZo" title="바데콜린 ep10-2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="TEGnjTT1fZo" aria-label="재생: 바데콜린 ep10-2" style="background-image:url(https://i.ytimg.com/vi/TEGnjTT1fZo/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep10-2</h3>
@@ -485,7 +492,7 @@
             <!-- 숏폼 카드: 바데콜린 ep10-1 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/FTk4pScPig4" title="바데콜린 ep10-1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="FTk4pScPig4" aria-label="재생: 바데콜린 ep10-1" style="background-image:url(https://i.ytimg.com/vi/FTk4pScPig4/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep10-1</h3>
@@ -496,7 +503,7 @@
             <!-- 숏폼 카드: 바데콜린 ep9 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/keeGXj8fQNc" title="바데콜린 ep9" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="keeGXj8fQNc" aria-label="재생: 바데콜린 ep9" style="background-image:url(https://i.ytimg.com/vi/keeGXj8fQNc/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep9</h3>
@@ -507,7 +514,7 @@
             <!-- 숏폼 카드: 바데콜린 ep8 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/433WLTrC6YU" title="바데콜린 ep8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="433WLTrC6YU" aria-label="재생: 바데콜린 ep8" style="background-image:url(https://i.ytimg.com/vi/433WLTrC6YU/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep8</h3>
@@ -518,7 +525,7 @@
             <!-- 숏폼 카드: 바데콜린 ep7 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/9XIJWF6QSjA" title="바데콜린 ep7" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="9XIJWF6QSjA" aria-label="재생: 바데콜린 ep7" style="background-image:url(https://i.ytimg.com/vi/9XIJWF6QSjA/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep7</h3>
@@ -529,7 +536,7 @@
             <!-- 숏폼 카드: 바데콜린 ep6 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/YO-dJLcZJ0g" title="바데콜린 ep6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="YO-dJLcZJ0g" aria-label="재생: 바데콜린 ep6" style="background-image:url(https://i.ytimg.com/vi/YO-dJLcZJ0g/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep6</h3>
@@ -540,7 +547,7 @@
             <!-- 숏폼 카드: 바데콜린 ep5 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/VrCbQIQ55dA" title="바데콜린 ep5" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="VrCbQIQ55dA" aria-label="재생: 바데콜린 ep5" style="background-image:url(https://i.ytimg.com/vi/VrCbQIQ55dA/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep5</h3>
@@ -551,7 +558,7 @@
             <!-- 숏폼 카드: 바데콜린 ep4 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/iR0blszxPgE" title="바데콜린 ep4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="iR0blszxPgE" aria-label="재생: 바데콜린 ep4" style="background-image:url(https://i.ytimg.com/vi/iR0blszxPgE/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep4</h3>
@@ -562,7 +569,7 @@
             <!-- 숏폼 카드: 바데콜린 ep3 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/pHyV1Dy_OUI" title="바데콜린 ep3" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="pHyV1Dy_OUI" aria-label="재생: 바데콜린 ep3" style="background-image:url(https://i.ytimg.com/vi/pHyV1Dy_OUI/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep3</h3>
@@ -573,7 +580,7 @@
             <!-- 숏폼 카드: 바데콜린 ep2 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/tPFjJfhpUeI" title="바데콜린 ep2" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="tPFjJfhpUeI" aria-label="재생: 바데콜린 ep2" style="background-image:url(https://i.ytimg.com/vi/tPFjJfhpUeI/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep2</h3>
@@ -584,7 +591,7 @@
             <!-- 숏폼 카드: 바데콜린 ep1 -->
             <article class="shorts-card">
               <div class="work-thumb thumb-vertical">
-                <iframe src="https://www.youtube.com/embed/hp_m-81--4c" title="바데콜린 ep1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="hp_m-81--4c" aria-label="재생: 바데콜린 ep1" style="background-image:url(https://i.ytimg.com/vi/hp_m-81--4c/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>ep1</h3>
@@ -606,7 +613,7 @@
             <!-- 작업 카드: AI 오디오북 - 늙은 잠녀가 바다에 던진 표주박의 비밀 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/F2_Op0sUTaA" title="늙은 잠녀가 바다에 던진 표주박의 비밀" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="F2_Op0sUTaA" aria-label="재생: 늙은 잠녀가 바다에 던진 표주박의 비밀" style="background-image:url(https://i.ytimg.com/vi/F2_Op0sUTaA/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>늙은 잠녀가 바다에 던진 표주박의 비밀</h3>
@@ -616,7 +623,7 @@
             <!-- 작업 카드: AI 오디오북 - 옛날이야기 2시간 연속 · 검은 소 '먹구름' -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/LdA7ONiAJ1M" title="옛날이야기 2시간 연속 · 검은 소 '먹구름'" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="LdA7ONiAJ1M" aria-label="재생: 옛날이야기 2시간 연속 · 검은 소 '먹구름'" style="background-image:url(https://i.ytimg.com/vi/LdA7ONiAJ1M/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>옛날이야기 2시간 연속 · 검은 소 '먹구름'</h3>
@@ -627,7 +634,7 @@
             <!-- 작업 카드: AI 오디오북 - 5년 동안 눈먼 척 연기했던 할머니 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/4IhrkvAlUFU" title="5년 동안 눈먼 척 연기했던 할머니" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="4IhrkvAlUFU" aria-label="재생: 5년 동안 눈먼 척 연기했던 할머니" style="background-image:url(https://i.ytimg.com/vi/4IhrkvAlUFU/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>5년 동안 눈먼 척 연기했던 할머니</h3>
@@ -657,7 +664,7 @@
           <!-- 숏폼 카드: 부천요양원 -->
           <article class="shorts-card">
             <div class="work-thumb thumb-vertical">
-              <iframe src="https://www.youtube.com/embed/kNlQA2H7Om8" title="부천요양원 홍보 숏폼" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              <button class="yt-facade" type="button" data-id="kNlQA2H7Om8" aria-label="재생: 부천요양원 홍보 숏폼" style="background-image:url(https://i.ytimg.com/vi/kNlQA2H7Om8/hqdefault.jpg)"><span class="yt-play"></span></button>
             </div>
             <div class="work-meta">
               <h3>부천요양원</h3>
@@ -718,7 +725,7 @@
             <!-- 작업 카드: 연수리포터 - 여권없이 떠나는 맛 여행! 함박마을 이색 맛집투어 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/4l6ofBMjieE" title="여권없이 떠나는 맛 여행! 함박마을 이색 맛집투어" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="4l6ofBMjieE" aria-label="재생: 여권없이 떠나는 맛 여행! 함박마을 이색 맛집투어" style="background-image:url(https://i.ytimg.com/vi/4l6ofBMjieE/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>여권없이 떠나는 맛 여행! 함박마을 이색 맛집투어</h3>
@@ -728,7 +735,7 @@
             <!-- 작업 카드: 연수리포터 - 연수구 꿈빛나래 키즈카페 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/h_H0o44JCdM" title="연수구 꿈빛나래 키즈카페" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="h_H0o44JCdM" aria-label="재생: 연수구 꿈빛나래 키즈카페" style="background-image:url(https://i.ytimg.com/vi/h_H0o44JCdM/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>연수구 꿈빛나래 키즈카페</h3>
@@ -739,7 +746,7 @@
             <!-- 작업 카드: 연수리포터 - 온가족이 함께 즐긴 하루, 연수구 능허대 문화축제 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/dVQ-nizItvY" title="온가족이 함께 즐긴 하루, 연수구 능허대 문화축제" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="dVQ-nizItvY" aria-label="재생: 온가족이 함께 즐긴 하루, 연수구 능허대 문화축제" style="background-image:url(https://i.ytimg.com/vi/dVQ-nizItvY/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>온가족이 함께 즐긴 하루, 연수구 능허대 문화축제</h3>
@@ -750,7 +757,7 @@
             <!-- 작업 카드: 연수리포터 - 에어컨 대신 스케이트! 선학국제빙상경기장 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/ajffUvecd5M" title="에어컨 대신 스케이트! 선학국제빙상경기장" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="ajffUvecd5M" aria-label="재생: 에어컨 대신 스케이트! 선학국제빙상경기장" style="background-image:url(https://i.ytimg.com/vi/ajffUvecd5M/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>에어컨 대신 스케이트! 선학국제빙상경기장</h3>
@@ -761,7 +768,7 @@
             <!-- 작업 카드: 연수리포터 - 연수구 물놀이터 완벽 가이드 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/MgLChSx_nVc" title="연수구 물놀이터 완벽 가이드" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="MgLChSx_nVc" aria-label="재생: 연수구 물놀이터 완벽 가이드" style="background-image:url(https://i.ytimg.com/vi/MgLChSx_nVc/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>연수구 물놀이터 완벽 가이드</h3>
@@ -772,7 +779,7 @@
             <!-- 작업 카드: 연수리포터 - 연수구에서 출발하는 오픈탑 바다여행 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/6ZGxCbNMxeA" title="연수구에서 출발하는 오픈탑 바다여행" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="6ZGxCbNMxeA" aria-label="재생: 연수구에서 출발하는 오픈탑 바다여행" style="background-image:url(https://i.ytimg.com/vi/6ZGxCbNMxeA/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>연수구에서 출발하는 오픈탑 바다여행</h3>
@@ -783,7 +790,7 @@
             <!-- 작업 카드: 연수리포터 - 테마파크 부럽지 않다! 연수구 액티비티 대형 놀이터 Best 6 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/30gws4FjEgo" title="테마파크 부럽지 않다! 연수구 액티비티 대형 놀이터 Best 6" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="30gws4FjEgo" aria-label="재생: 테마파크 부럽지 않다! 연수구 액티비티 대형 놀이터 Best 6" style="background-image:url(https://i.ytimg.com/vi/30gws4FjEgo/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>테마파크 부럽지 않다! 연수구 액티비티 대형 놀이터 Best 6</h3>
@@ -794,7 +801,7 @@
             <!-- 작업 카드: 연수리포터 - 벚꽃길 따라 송도까지, 달라진 산책길을 걷다 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/CKrPoq67R38" title="벚꽃길 따라 송도까지, 달라진 산책길을 걷다" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="CKrPoq67R38" aria-label="재생: 벚꽃길 따라 송도까지, 달라진 산책길을 걷다" style="background-image:url(https://i.ytimg.com/vi/CKrPoq67R38/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>벚꽃길 따라 송도까지, 달라진 산책길을 걷다</h3>
@@ -805,7 +812,7 @@
             <!-- 작업 카드: 연수리포터 - 3월, 아이와 함께 걷는 청량산 역사 나들이 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/BFI_RcU-U1U" title="3월, 아이와 함께 걷는 청량산 역사 나들이" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="BFI_RcU-U1U" aria-label="재생: 3월, 아이와 함께 걷는 청량산 역사 나들이" style="background-image:url(https://i.ytimg.com/vi/BFI_RcU-U1U/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>3월, 아이와 함께 걷는 청량산 역사 나들이</h3>
@@ -816,7 +823,7 @@
             <!-- 작업 카드: 연수리포터 - 연수구 실내 육아 공간 활용 가이드 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/nSEChpof0vA" title="연수구 실내 육아 공간 활용 가이드" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="nSEChpof0vA" aria-label="재생: 연수구 실내 육아 공간 활용 가이드" style="background-image:url(https://i.ytimg.com/vi/nSEChpof0vA/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>연수구 실내 육아 공간 활용 가이드</h3>
@@ -838,7 +845,7 @@
             <!-- 작업 카드: 러시아어 한스푼 - 청치마 입고 눈의 왕국에 나갔다 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/BUxJTEGdmcc" title="청치마 입고 눈의 왕국에 나갔다" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="BUxJTEGdmcc" aria-label="재생: 청치마 입고 눈의 왕국에 나갔다" style="background-image:url(https://i.ytimg.com/vi/BUxJTEGdmcc/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>청치마 입고 눈의 왕국에 나갔다</h3>
@@ -848,7 +855,7 @@
             <!-- 작업 카드: 러시아어 한스푼 - 나 납치당하는 거 아니지? 키르기스스탄 도착 첫날 밤 -->
             <article class="shorts-card">
               <div class="work-thumb">
-                <iframe src="https://www.youtube.com/embed/qRTO3v7Deqs" title="나 납치당하는 거 아니지? 키르기스스탄 도착 첫날 밤" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                <button class="yt-facade" type="button" data-id="qRTO3v7Deqs" aria-label="재생: 나 납치당하는 거 아니지? 키르기스스탄 도착 첫날 밤" style="background-image:url(https://i.ytimg.com/vi/qRTO3v7Deqs/hqdefault.jpg)"><span class="yt-play"></span></button>
               </div>
               <div class="work-meta">
                 <h3>나 납치당하는 거 아니지? 키르기스스탄 도착 첫날 밤</h3>
@@ -874,5 +881,12 @@
     <p>© 2026 Jeein Kim. All rights reserved.</p>
   </footer>
 
+<script>
+document.addEventListener('click',function(e){var b=e.target.closest('.yt-facade');if(!b)return;
+var f=document.createElement('iframe');f.className='yt-iframe';f.src='https://www.youtube.com/embed/'+b.dataset.id+'?autoplay=1';
+f.title=b.getAttribute('aria-label')||'video';f.setAttribute('allow','autoplay; encrypted-media; picture-in-picture; fullscreen');f.setAttribute('allowfullscreen','');
+b.replaceWith(f);});
+</script>
 </body>
 </html>
+
